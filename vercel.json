@@ -13,8 +13,8 @@
     ],
     "crons": [
         {
-            "path": "/api/cron",
-            "schedule": "30 8 * * *"
+            "path": "/cron",
+            "schedule": "10 9 * * *"
         }
     ]
 }

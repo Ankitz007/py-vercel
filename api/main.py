@@ -42,6 +42,4 @@ def run_cron_job():
     # Here you would put the code for your scheduled task
     # For example, sending emails, processing data, etc.
 
-    print("Cron job was invoked! 🥳")
-
-    return JSONResponse(content={"message": "Cron was invoked"})
+    return JSONResponse(content={"message": "Cron job was invoked! 🥳"})
