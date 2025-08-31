@@ -2,7 +2,6 @@ from datetime import datetime
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import pytz
-import uvicorn
 
 app = FastAPI()
 
@@ -32,7 +31,3 @@ async def root():
         "current_time": get_current_ist_time(),
         "timezone": "Asia/Kolkata",
     }
-
-
-if __name__ == "__main__":
-    uvicorn.run("main:app", host="0.0.0.0", port=8000)
